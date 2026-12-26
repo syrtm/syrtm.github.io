@@ -47,6 +47,10 @@ header .scene{margin-top:-16vw}h1 br{display:none}
 .cloud{animation:cl 60s linear infinite alternate}@keyframes cl{to{transform:translateX(160px)}}
 .boat{animation:bo 40s ease-in-out infinite alternate}@keyframes bo{to{transform:translateX(190px)}}
 .lit{animation:li 7s steps(1) infinite}@keyframes li{50%{opacity:.25}}}
+@media(min-width:901px){header{height:calc(100svh - 58px);min-height:520px}
+header .scene{position:absolute;left:0;bottom:0;margin:0}
+.hero{padding-top:min(5vw,5.5svh)}h1{font-size:clamp(96px,min(14vw,20svh),216px)}
+.hero p{font-size:clamp(18px,2.7svh,24px);max-width:58ch;margin-top:clamp(20px,4.4svh,52px)}.btns{margin-top:clamp(16px,2.8svh,28px)}}
 /* work */
 .work{background:var(--sea);color:#fff}
 .hours{margin-top:48px;display:grid;gap:34px}
